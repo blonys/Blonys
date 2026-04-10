@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Store</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#fafafa;color:#111}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:white;border-bottom:1px solid #eee;position:sticky;top:0}
+.logo{font-weight:700;font-size:22px;letter-spacing:2px}
+nav a{margin:0 15px;text-decoration:none;color:#111;font-weight:500}
+.hero{height:60vh;background:url('https://images.unsplash.com/photo-1523381294911-8d3cead13475?q=80&w=1400') center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:white;text-align:center}
+.hero h1{font-size:48px;background:rgba(0,0,0,0.4);padding:20px 30px;border-radius:8px}
+.categories{display:flex;justify-content:center;gap:20px;padding:40px 20px}
+.cat{background:white;padding:15px 25px;border-radius:30px;border:1px solid #ddd;cursor:pointer}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;padding:40px}
+.product{background:white;border-radius:12px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,0.05);transition:0.2s}
+.product:hover{transform:translateY(-5px)}
+.product img{width:100%;height:220px;object-fit:cover}
+.product-info{padding:15px}
+.product-info h3{margin:0 0 5px}
+.price{font-weight:700}
+button.buy{margin-top:10px;padding:10px 15px;border:none;background:#111;color:white;border-radius:6px;cursor:pointer}
+footer{background:#111;color:white;padding:40px;text-align:center;margin-top:40px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MY BRAND</div>
+<nav>
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Categories</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>New Collection</h1>
+</section>
+
+<div class="categories">
+<div class="cat">Clothing</div>
+<div class="cat">Accessories</div>
+<div class="cat">Tech</div>
+<div class="cat">Shoes</div>
+</div>
+
+<section class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800">
+<div class="product-info">
+<h3>Classic T‑Shirt</h3>
+<div class="price">$29</div>
+<button class="buy">Add to Cart</button>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800">
+<div class="product-info">
+<h3>Street Sneakers</h3>
+<div class="price">$79</div>
+<button class="buy">Add to Cart</button>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800">
+<div class="product-info">
+<h3>Luxury Watch</h3>
+<div class="price">$120</div>
+<button class="buy">Add to Cart</button>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 My Brand Store</p>
+</footer>
+
+</body>
+</html>
